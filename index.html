@@ -56,9 +56,9 @@
       var buildUrl = "Build";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/8b7707b1fcff176c5b78d18832625dca.data.unityweb",
+        dataUrl: buildUrl + "/5b4f723ee78fc06325c5be3e1a2b41d1.data.unityweb",
         frameworkUrl: buildUrl + "/81b3074809730510aae3545034f48b5e.framework.js.unityweb",
-        codeUrl: buildUrl + "/350eb79f8291dfb7829170b293e55714.wasm.unityweb",
+        codeUrl: buildUrl + "/d944bca60415afb5ffeb3742bf46a582.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "HMVE Studios",
         productName: "Armada Fall",
@@ -89,7 +89,7 @@
       }
 
       var script = document.createElement("script");
-      script.src = buildUrl + "/6071c3fb7474870cb234d313e742ac81.loader.js";
+      script.src = buildUrl + "/57eea9f2a48f92c9478a10211a21968e.loader.js";
       script.onload = function () {
         createUnityInstance(canvas, config, function (progress) {
           document.querySelector("#fill").style.width = (100 * progress) + "%";
